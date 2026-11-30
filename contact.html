@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Shailja Patel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Contact Shailja Patel</h1>
+        <p>For teaching opportunities, academic collaboration and professional enquiries.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a> |
+        <a href="about.html">About &amp; Skills</a> |
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Contact Information</h2>
+            <address>
+                <p>Email: <a style="color: #38bdf8;" href="mailto:dit.instructor@traininghubx.io">dit.instructor@traininghubx.io</a></p>
+                <p>Phone: <a style="color: #38bdf8;" href="tel:+1123123123">+1 (123) 132-1232</a></p>
+            </address>
+        </section>
+
+        <section>
+            <h2>Send an Enquiry</h2>
+            <!-- Classroom demonstration form.
+                 This form validates in the browser but does not send or store submissions.
+                 Connect a backend or form service before using it for real enquiries. -->
+            <form action="index.html" method="get">
+                <p>
+                    <label for="name">Your name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </p>
+
+                <p>
+                    <label for="email">Your email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone number (optional):</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                </p>
+
+                <p>
+                    <label for="enquiry-type">Enquiry type:</label><br>
+                    <select id="enquiry-type" name="enquiryType" required>
+                        <option value="">-- Select an enquiry type --</option>
+                        <option value="teaching">Teaching opportunity</option>
+                        <option value="academic">Academic collaboration</option>
+                        <option value="mentoring">Project mentoring</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for=""Enquiry-type">Enquiry type: </label><br>
+                    <select id="enquiry-type" name="enquiryType" required>
+                        <option value="">-- Select Enquiry Type --</option>
+                        <option value="Internship">Internship</option>
+                        <option value="Project">Project</option>
+                        <option value="Collaboration">Collaboration</option>
+                        <option value="JobOpportunity">Job Opportunity</option>
+                        <option value="GenEnqury">General Enquiry</option>
+                    </select>
+                </p>
+                <fieldset>
+                    <legend>Preferred response method:</legend>
+                    <input type="radio" id="by-email" name="responseMethod" value="email" required>
+                    <label for="by-email">Email</label><br>
+                    <input type="radio" id="by-phone" name="responseMethod" value="phone">
+                    <label for="by-phone">Phone</label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="40"
+                              placeholder="Write your enquiry here..." required></textarea>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="permission" name="permission" value="yes" required>
+                    <label for="permission">I agree to be contacted about this enquiry.</label>
+                </p>
+                <p>
+                  <fieldset>
+                    <legend>Select Your Areas of Interest:</legend>
+                    <input type="checkbox" id="interest1" name="skills" value="Web Development">
+                    <label for="interest1">Web Development</label><br>
+                    <input type="checkbox" id="interest2" name="skills" value="Software Development">
+                    <label for="interest2">Software Development</label><br>
+                    <input type="checkbox" id="interest3" name="skills" value="Database Administration">
+                    <label for="interest3">Database Administration</label>
+                  </fieldset>
+                </p>
+                <button type="submit">Submit Enquiry</button>
+                <button type="reset">Clear Form</button>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Helpful Information</h2>
+            <p style="text-align:justify">You can also contact me directly by email or phone using the links above.</p>
+            <p style="text-align:justify">Please do not submit passwords or other sensitive information through this demonstration form.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p><a href="index.html">Return to Home</a> | &copy; 2026 Shailja Patel</p>
+    </footer>
+</body>
+</html>
